@@ -162,3 +162,7 @@ The unifying observation: WS1 priced the *CPU* axis and accounted the
 Nothing here blocks the protocol design — but rollout must not flip
 `PostQuantumSignatures` on a fee schedule that assumes 65-byte signatures
 are the marginal case.
+
+> **Update:** the deferred repricing above is now designed in
+> [`fee-model-pq-bytes.md`](fee-model-pq-bytes.md) (capacity-parity byte
+> price, per-scheme envelope constants, compute-weight complement).
